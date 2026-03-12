@@ -23,6 +23,7 @@ import ProfilePage from "../component/Main/Profile/ProfilePage";
 import NewsTable from "../page/News/NewsTable";
 import AdminRoutes from "./AdminRoutes";
 import ErrorElement from "../component/errorElement/ErrorElement";
+import UserManagementMain from "../page/userManagement/UserManagementMain";
 
 const router = createBrowserRouter([
   {
@@ -65,6 +66,10 @@ const router = createBrowserRouter([
       {
         path: "promote-request",
         element: <ManageOrderTable />,
+      },
+      {
+        path: "users",
+        element: <UserManagementMain />,
       },
       {
         path: "settings",

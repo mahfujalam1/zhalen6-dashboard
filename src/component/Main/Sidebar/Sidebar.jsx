@@ -25,6 +25,7 @@ const navItems = [
   { label: "Users Management", to: "/users-management", icon: User },
   { label: "Promote Request", to: "/promote-request", icon: BadgePercent },
   { label: "Category Manage", to: "/category-manage", icon: LayoutGrid },
+  { label: "Create User", to: "/users", icon: Users },
 ];
 
 const settingsSubRoutes = [
